@@ -4,140 +4,408 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gallery — The Velora</title>
+<meta name="description" content="Explore The Velora's handmade pipe cleaner flowers, bouquets, bag charms, keychains, fridge magnets, gift hampers, and custom creations.">
+<meta name="theme-color" content="#FBF5EE">
+<meta property="og:title" content="Gallery — The Velora">
+<meta property="og:description" content="Browse handmade pipe cleaner flowers, customised bouquets, hampers, charms, and gifts — tap any piece to order via WhatsApp or Instagram DM.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/logo.png">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600;700&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Figtree:wght@300..700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,100,400..700;1,9..144,100,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="site-header">
   <div class="nav-inner">
     <a href="index.html" class="brand">
       <div class="brand-badge">
-        <img src="./assets/logo.jpg" alt="Velora Logo">
-  <path d="M30 75 Q20 55 28 35 Q34 20 50 15" stroke="#B8935F" stroke-width="2.2" fill="none"/>
-  <ellipse cx="34" cy="30" rx="5" ry="9" fill="#B8935F" transform="rotate(-30 34 30)"/>
-  <ellipse cx="26" cy="45" rx="5" ry="9" fill="#B8935F" transform="rotate(-10 26 45)"/>
-  <ellipse cx="30" cy="60" rx="5" ry="9" fill="#B8935F" transform="rotate(20 30 60)"/>
-</svg></div>
+        <img src="images/logo.png" alt="The Velora logo" width="44" height="44">
+      </div>
       <div class="brand-name">வே<span>lora</span></div>
     </a>
-    <nav class="main-nav" id="mainNav">
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="index.html" class="nav-link">Home</a>
       <a href="about.html" class="nav-link">About Us</a>
-      <a href="gallery.html" class="nav-link active">Gallery</a>
+      <a href="gallery.html" class="nav-link active" aria-current="page">Gallery</a>
       <a href="custom.html" class="nav-link">Custom Order</a>
-      <a href="workshop.html" class="nav-link">Workshops & Kits</a>
+      <a href="workshop.html" class="nav-link">Workshops &amp; DIY</a>
       <a href="reviews.html" class="nav-link">Reviews</a>
       <a href="faq.html" class="nav-link">FAQs</a>
       <a href="contact.html" class="nav-link">Contact</a>
     </nav>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="#4A382C" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
   </div>
 </header>
-<main>
 
-<div class="wrap" style="padding-top:60px;">
-  <div class="section-head">
-    <span class="eyebrow">Our work</span>
-    <h2>Current &amp; previous creations</h2>
-    <p>A running look at what we've made — every piece began as someone's idea in a DM.</p>
+<main id="main-content">
+  <div class="wrap" style="padding-top:60px;">
+    <div class="section-head">
+      <span class="eyebrow">Our work</span>
+      <h1>Current &amp; previous creations</h1>
+      <p>Handmade pipe cleaner flowers, customised bouquets, creative gifts, and hampers — tap any piece to view details or start an order over DM.</p>
+    </div>
+
+    <div class="gallery-controls">
+      <div class="gallery-top-bar">
+        <div class="status-toggle" id="statusToggle" role="group" aria-label="Filter by availability">
+          <button type="button" class="status-btn active" data-status="all">All</button>
+          <button type="button" class="status-btn" data-status="current">Current</button>
+          <button type="button" class="status-btn" data-status="previous">Previous works</button>
+        </div>
+        <span class="gallery-count" id="galleryCount" aria-live="polite">0 pieces</span>
+      </div>
+
+      <div class="filter-row" id="filterRow" role="group" aria-label="Filter by category"></div>
+      <div class="filter-subrow" id="subtypeRow" role="group" aria-label="Filter bouquets by type" hidden></div>
+    </div>
+
+    <div class="gallery-masonry" id="fullGallery"></div>
+
+    <div class="gallery-more">
+      <p style="color:var(--ink-soft); font-size:0.95rem; margin-bottom:18px;">Want to see even more? Our full, constantly-updated portfolio lives on Instagram.</p>
+      <a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" class="btn btn-insta" data-velora-ig>Browse Full Portfolio on Instagram</a>
+    </div>
   </div>
-  <div class="filter-row" id="filterRow"></div>
-  <div class="gallery-grid" id="fullGallery"></div>
-  <div class="gallery-more">
-    <p style="color:var(--ink-soft); font-size:0.9rem; margin-bottom:18px;">Want to see even more? Our full, constantly-updated portfolio lives on Instagram.</p>
-    <a href="https://instagram.com/thevelora" target="_blank" rel="noopener" class="btn btn-insta">Browse Full Portfolio on Instagram</a>
+</main>
+
+<!-- Accessible Lightbox Modal -->
+<div class="lightbox-backdrop" id="galleryLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+  <div class="lightbox-dialog" id="lightboxDialog">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <div class="lightbox-media-col">
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-thumbs" id="lightboxThumbs" aria-label="Additional photos"></div>
+    </div>
+    <div class="lightbox-info">
+      <div>
+        <div class="gallery-card-meta">
+          <span class="tag" id="lightboxCategory"></span>
+          <span class="status-pill" id="lightboxStatus"></span>
+        </div>
+        <h2 id="lightboxTitle"></h2>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+      </div>
+      <div>
+        <div class="lightbox-actions">
+          <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block" id="lightboxWaBtn">Order this on WhatsApp</a>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-insta btn-block" id="lightboxIgBtn">DM on Instagram</a>
+        </div>
+        <div class="lightbox-nav">
+          <button type="button" class="lightbox-nav-btn" id="lightboxPrev" aria-label="Previous piece">&larr; Prev</button>
+          <span class="lightbox-pos" id="lightboxPos">1 / 13</span>
+          <button type="button" class="lightbox-nav-btn" id="lightboxNext" aria-label="Next piece">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
   </div>
 </div>
 
-</main>
 <footer>
   <div class="wrap">
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <div class="brand-badge"><img src="./assets/logo.jpg" alt="Velora Logo">
-  <path d="M30 75 Q20 55 28 35 Q34 20 50 15" stroke="#B8935F" stroke-width="2.2" fill="none"/>
-  <ellipse cx="34" cy="30" rx="5" ry="9" fill="#B8935F" transform="rotate(-30 34 30)"/>
-  <ellipse cx="26" cy="45" rx="5" ry="9" fill="#B8935F" transform="rotate(-10 26 45)"/>
-  <ellipse cx="30" cy="60" rx="5" ry="9" fill="#B8935F" transform="rotate(20 30 60)"/>
-</svg></div>
-          <div class="brand-name" style="color:var(--white);">வே<span>lora</span></div>
+          <div class="brand-badge"><img src="images/logo.png" alt="The Velora logo" width="44" height="44"></div>
+          <div class="brand-name">வே<span>lora</span></div>
         </div>
-        <p class="desc">Affordable, fully-customisable handmade pieces — designed with you, made for you. Est. 8 December 2025.</p>
+        <p class="desc">Handmade pipe cleaner flowers, customised bouquets, creative gifts, DIY kits and workshops. Est. 8 December 2025.</p>
       </div>
       <div>
         <h5>Explore</h5>
         <ul>
           <li><a href="gallery.html">Gallery</a></li>
           <li><a href="custom.html">Custom Order</a></li>
-          <li><a href="workshop.html">Workshops &amp; Kits</a></li>
+          <li><a href="workshop.html#workshops">Workshops &amp; DIY</a></li>
+          <li><a href="workshop.html#diy-kits">DIY Kits</a></li>
           <li><a href="faq.html">FAQs</a></li>
         </ul>
       </div>
       <div>
         <h5>Say hello</h5>
         <ul>
-         <li><a href="mailto:hello@thevelora.com">hello@thevelora.com</a></li>
-          <li><a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener">@thevelora</a></li>
-          <li><a href="tel:+910000000000">+91 9941555151</a></li>
+          <li><a href="mailto:theveloragirl@gmail.com" data-velora-email>theveloragirl@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" data-velora-ig data-velora-text="handle">@thevelora</a></li>
+          <li><a href="tel:+919941555151" data-velora-phone>+91 9941555151</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">© 2026 The Velora. All pieces made with care.</div>
   </div>
 </footer>
+
+<script src="js/gallery-data.js"></script>
 <script src="script.js"></script>
 <script>
+(() => {
+  const items = window.VELORA_GALLERY || [];
+  const allCategories = window.VELORA_GALLERY_CATEGORIES || [
+    'Bouquets',
+    'Bag Charms',
+    'Keychains',
+    'Fridge Magnets',
+    'Charger Cable Protectors',
+    'Curtain Ties',
+    'Frames',
+    'Pots',
+    'Gift Hampers'
+  ];
+  const bouquetSubtypes = [
+    { value: 'All bouquets', label: 'All bouquets' },
+    { value: 'Chocolate bouquet', label: 'Chocolate' },
+    { value: 'Customized bouquet', label: 'Customized' },
+    { value: 'Mini bouquet', label: 'Mini' },
+    { value: 'Photo bouquet', label: 'Photo' }
+  ];
 
-function leafSVG(color){
-  return `<svg viewBox="0 0 100 100" fill="none"><path d="M35 80 Q20 55 30 30 Q38 12 60 8" stroke="${color}" stroke-width="2.2" fill="none"/>
-  <ellipse cx="42" cy="22" rx="7" ry="13" fill="${color}" transform="rotate(-25 42 22)"/>
-  <ellipse cx="30" cy="42" rx="7" ry="13" fill="${color}" transform="rotate(-5 30 42)" opacity="0.75"/>
-  <ellipse cx="26" cy="62" rx="7" ry="13" fill="${color}" transform="rotate(20 26 62)"/>
-  </svg>`;
-}
+  const fullGallery = document.getElementById('fullGallery');
+  const filterRow = document.getElementById('filterRow');
+  const subtypeRow = document.getElementById('subtypeRow');
+  const statusToggle = document.getElementById('statusToggle');
+  const galleryCount = document.getElementById('galleryCount');
 
+  let activeCategory = 'All';
+  let activeSubtype = 'All bouquets';
+  let activeStatus = 'all';
+  let visibleItems = items.slice();
 
-const galleryItems = [
-  {cat:'Jewellery', tag:'Jewellery', title:'Beaded Initial Bracelet', color:'#F0BFA0'},
-  {cat:'Keychains', tag:'Keychains', title:'Pastel Charm Keyring', color:'#F5E3D8'},
-  {cat:'Resin', tag:'Resin Art', title:'Pressed-Flower Coaster Set', color:'#E29C74'},
-  {cat:'Jewellery', tag:'Jewellery', title:'Layered Chain Necklace', color:'#D8B98A'},
-  {cat:'Gifts', tag:'Personalised Gift', title:'Custom Name Tag', color:'#F0BFA0'},
-  {cat:'Resin', tag:'Resin Art', title:'Ocean Wave Bookmark', color:'#F5E3D8'},
-  {cat:'Keychains', tag:'Keychains', title:'Mini Bow Keychain', color:'#E29C74'},
-  {cat:'Jewellery', tag:'Jewellery', title:'Birthstone Ring', color:'#D8B98A'},
-  {cat:'Gifts', tag:'Personalised Gift', title:'Photo Charm Set', color:'#F0BFA0'},
-];
+  const categories = ['All', ...allCategories];
+  filterRow.innerHTML = categories.map((cat, idx) =>
+    `<button type="button" class="filter-chip ${idx === 0 ? 'active' : ''}" data-cat="${cat}">${cat}</button>`
+  ).join('');
 
+  subtypeRow.innerHTML = bouquetSubtypes.map((sub, idx) =>
+    `<button type="button" class="filter-chip sub-chip ${idx === 0 ? 'active' : ''}" data-sub="${sub.value}">${sub.label}</button>`
+  ).join('');
 
-function cardHTML(item){
-  return `<div class="gallery-card" data-cat="${item.cat}">
-    <div class="gallery-media" style="background:${item.color}22;">${leafSVG(item.color)}</div>
-    <div class="info"><span class="tag">${item.tag}</span><h4>${item.title}</h4></div>
-  </div>`;
-}
+  function updateSubtypeVisibility() {
+    if (activeCategory === 'Bouquets') {
+      subtypeRow.hidden = false;
+    } else {
+      subtypeRow.hidden = true;
+      activeSubtype = 'All bouquets';
+      subtypeRow.querySelectorAll('.sub-chip').forEach((b, i) => b.classList.toggle('active', i === 0));
+    }
+  }
 
-document.getElementById('fullGallery').innerHTML = galleryItems.map(cardHTML).join('');
+  function renderGallery() {
+    visibleItems = items.filter((item) => {
+      const catMatch = activeCategory === 'All' || item.category === activeCategory;
+      const subMatch = activeCategory !== 'Bouquets' || activeSubtype === 'All bouquets' || item.subtype === activeSubtype;
+      const statusMatch = activeStatus === 'all' || item.status === activeStatus;
+      return catMatch && subMatch && statusMatch;
+    });
 
-const cats = ['All', ...new Set(galleryItems.map(i=>i.cat))];
-const filterRow = document.getElementById('filterRow');
-filterRow.innerHTML = cats.map((c,i)=>`<button class="filter-chip ${i===0?'active':''}" data-cat="${c}">${c}</button>`).join('');
-filterRow.addEventListener('click', e=>{
-  const btn = e.target.closest('.filter-chip');
-  if(!btn) return;
-  filterRow.querySelectorAll('.filter-chip').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  const cat = btn.dataset.cat;
-  document.querySelectorAll('#fullGallery .gallery-card').forEach(card=>{
-    card.style.display = (cat==='All' || card.dataset.cat===cat) ? '' : 'none';
+    galleryCount.textContent = `${visibleItems.length} ${visibleItems.length === 1 ? 'piece' : 'pieces'}`;
+
+    if (!visibleItems.length) {
+      fullGallery.className = '';
+      fullGallery.innerHTML = `<div class="gallery-empty">
+        <p style="margin-bottom:18px;">Nothing here yet. Tell us what you'd like and we'll make it.</p>
+        <a href="custom.html" class="btn btn-primary">Custom Order</a>
+      </div>`;
+      return;
+    }
+
+    fullGallery.className = 'gallery-masonry';
+    fullGallery.innerHTML = visibleItems.map((item, idx) => {
+      const statusLabel = item.status === 'previous' ? 'Previous work' : 'Current';
+      const statusCls = item.status === 'previous' ? 'is-previous' : '';
+      const catLabel = item.subtype ? `${item.category} · ${item.subtype}` : item.category;
+      return `<article class="gallery-card" data-cat="${item.category}" data-status="${item.status}">
+        <button type="button" class="gallery-card-btn" data-index="${idx}" aria-label="View ${item.title} details">
+          <div class="gallery-media">${veloraPictureHTML(item.image, item.title + ' — ' + item.category, { width: 800, height: 900, lazy: true })}</div>
+          <div class="info">
+            <div class="gallery-card-meta">
+              <span class="tag">${catLabel}</span>
+              <span class="status-pill ${statusCls}">${statusLabel}</span>
+            </div>
+            <h3>${item.title}</h3>
+            <p class="desc-snippet">${item.description}</p>
+          </div>
+        </button>
+      </article>`;
+    }).join('');
+    if (window.veloraSweepImages) window.veloraSweepImages();
+  }
+
+  filterRow.addEventListener('click', (e) => {
+    const btn = e.target.closest('.filter-chip');
+    if (!btn) return;
+    activeCategory = btn.dataset.cat;
+    filterRow.querySelectorAll('.filter-chip').forEach((b) => b.classList.toggle('active', b === btn));
+    updateSubtypeVisibility();
+    renderGallery();
   });
-});
+
+  subtypeRow.addEventListener('click', (e) => {
+    const btn = e.target.closest('.sub-chip');
+    if (!btn) return;
+    activeSubtype = btn.dataset.sub;
+    subtypeRow.querySelectorAll('.sub-chip').forEach((b) => b.classList.toggle('active', b === btn));
+    renderGallery();
+  });
+
+  statusToggle.addEventListener('click', (e) => {
+    const btn = e.target.closest('.status-btn');
+    if (!btn) return;
+    activeStatus = btn.dataset.status;
+    statusToggle.querySelectorAll('.status-btn').forEach((b) => b.classList.toggle('active', b === btn));
+    renderGallery();
+  });
+
+  // Lightbox logic
+  const backdrop = document.getElementById('galleryLightbox');
+  const dialog = document.getElementById('lightboxDialog');
+  const mediaEl = document.getElementById('lightboxMedia');
+  const thumbsEl = document.getElementById('lightboxThumbs');
+  const catEl = document.getElementById('lightboxCategory');
+  const statusEl = document.getElementById('lightboxStatus');
+  const titleEl = document.getElementById('lightboxTitle');
+  const descEl = document.getElementById('lightboxDesc');
+  const waBtn = document.getElementById('lightboxWaBtn');
+  const igBtn = document.getElementById('lightboxIgBtn');
+  const posEl = document.getElementById('lightboxPos');
+  const closeBtn = document.getElementById('lightboxClose');
+  const prevBtn = document.getElementById('lightboxPrev');
+  const nextBtn = document.getElementById('lightboxNext');
+
+  let currentIndex = 0;
+  let lastTrigger = null;
+
+  function renderLightboxImage(src, alt) {
+    mediaEl.classList.remove('is-fallback');
+    mediaEl.innerHTML = veloraPictureHTML(src, alt, { width: 900, height: 900, lazy: false });
+    if (window.veloraSweepImages) window.veloraSweepImages();
+  }
+
+  function showSlide(idx) {
+    if (!visibleItems.length) return;
+    currentIndex = (idx + visibleItems.length) % visibleItems.length;
+    const item = visibleItems[currentIndex];
+    const galleryAngles = Array.isArray(item.images) && item.images.length ? item.images : [item.image];
+
+    renderLightboxImage(galleryAngles[0], item.title);
+
+    if (galleryAngles.length > 1) {
+      thumbsEl.innerHTML = galleryAngles.map((src, i) =>
+        `<button type="button" class="lightbox-thumb ${i === 0 ? 'active' : ''}" data-src="${src}" aria-label="View angle ${i + 1}"><img src="${src}" alt="${item.title} angle ${i + 1}"></button>`
+      ).join('');
+      thumbsEl.style.display = 'flex';
+    } else {
+      thumbsEl.innerHTML = '';
+      thumbsEl.style.display = 'none';
+    }
+
+    catEl.textContent = item.subtype ? `${item.category} · ${item.subtype}` : item.category;
+    statusEl.textContent = item.status === 'previous' ? 'Previous work' : 'Current';
+    statusEl.className = `status-pill ${item.status === 'previous' ? 'is-previous' : ''}`;
+    titleEl.textContent = item.title;
+    descEl.textContent = item.description;
+    posEl.textContent = `${currentIndex + 1} / ${visibleItems.length}`;
+
+    const waNumber = (window.VELORA && window.VELORA.whatsapp) || '919941555151';
+    const igHandle = (window.VELORA && window.VELORA.instagram) || 'thevelora11.11';
+    const prefilled = `Hi Velora! I'm interested in "${item.title}"`;
+    waBtn.href = `https://wa.me/${waNumber}?text=${encodeURIComponent(prefilled)}`;
+    igBtn.href = `https://www.instagram.com/${igHandle}/`;
+  }
+
+  function openLightbox(idx, triggerEl) {
+    lastTrigger = triggerEl || document.activeElement;
+    showSlide(idx);
+    backdrop.classList.add('open');
+    backdrop.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+
+  function closeLightbox() {
+    backdrop.classList.remove('open');
+    backdrop.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastTrigger && typeof lastTrigger.focus === 'function') {
+      lastTrigger.focus();
+    }
+  }
+
+  fullGallery.addEventListener('click', (e) => {
+    const btn = e.target.closest('.gallery-card-btn');
+    if (!btn) return;
+    openLightbox(Number(btn.dataset.index), btn);
+  });
+
+  thumbsEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('.lightbox-thumb');
+    if (!btn) return;
+    thumbsEl.querySelectorAll('.lightbox-thumb').forEach((b) => b.classList.toggle('active', b === btn));
+    renderLightboxImage(btn.dataset.src, titleEl.textContent);
+  });
+
+  closeBtn.addEventListener('click', closeLightbox);
+  prevBtn.addEventListener('click', () => showSlide(currentIndex - 1));
+  nextBtn.addEventListener('click', () => showSlide(currentIndex + 1));
+
+  backdrop.addEventListener('click', (e) => {
+    if (e.target === backdrop) closeLightbox();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (!backdrop.classList.contains('open')) return;
+    if (e.key === 'Escape') {
+      closeLightbox();
+    } else if (e.key === 'ArrowLeft') {
+      showSlide(currentIndex - 1);
+    } else if (e.key === 'ArrowRight') {
+      showSlide(currentIndex + 1);
+    } else if (e.key === 'Tab') {
+      const focusable = Array.from(dialog.querySelectorAll('a[href], button:not([disabled])'));
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+  });
+
+  // Mobile swipe support on lightbox
+  let touchStartX = 0;
+  let touchStartY = 0;
+  dialog.addEventListener('touchstart', (e) => {
+    if (!e.touches.length) return;
+    touchStartX = e.touches[0].clientX;
+    touchStartY = e.touches[0].clientY;
+  }, { passive: true });
+  dialog.addEventListener('touchend', (e) => {
+    if (!e.changedTouches.length) return;
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    const dy = e.changedTouches[0].clientY - touchStartY;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) {
+      if (dx < 0) showSlide(currentIndex + 1);
+      else showSlide(currentIndex - 1);
+    }
+  }, { passive: true });
+
+  renderGallery();
+
+  // Open deep-linked item from Home page if ?item=<id> is present
+  const params = new URLSearchParams(window.location.search);
+  const targetId = params.get('item');
+  if (targetId) {
+    const matchIdx = visibleItems.findIndex((it) => it.id === targetId);
+    if (matchIdx >= 0) openLightbox(matchIdx);
+  }
+})();
 </script>
 </body>
 </html>

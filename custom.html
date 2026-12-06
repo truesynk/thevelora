@@ -4,57 +4,60 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Custom Order — The Velora</title>
+<meta name="description" content="Order a custom handmade pipe cleaner flower bouquet, gift hamper, bag charm, keychain, frame, or pot from The Velora via WhatsApp or Instagram DM.">
+<meta name="theme-color" content="#FBF5EE">
+<meta property="og:title" content="Custom Order — The Velora">
+<meta property="og:description" content="Tell us your colours, bouquet type, and occasion — send your custom pipe cleaner flower or gift idea straight to WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/logo.png">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600;700&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Figtree:wght@300..700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,100,400..700;1,9..144,100,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="site-header">
   <div class="nav-inner">
     <a href="index.html" class="brand">
-      <div class="brand-badge"><img src="./assets/logo.jpg" alt="Velora Logo">
-  <path d="M30 75 Q20 55 28 35 Q34 20 50 15" stroke="#B8935F" stroke-width="2.2" fill="none"/>
-  <ellipse cx="34" cy="30" rx="5" ry="9" fill="#B8935F" transform="rotate(-30 34 30)"/>
-  <ellipse cx="26" cy="45" rx="5" ry="9" fill="#B8935F" transform="rotate(-10 26 45)"/>
-  <ellipse cx="30" cy="60" rx="5" ry="9" fill="#B8935F" transform="rotate(20 30 60)"/>
-</svg></div>
+      <div class="brand-badge"><img src="images/logo.png" alt="The Velora logo" width="44" height="44"></div>
       <div class="brand-name">வே<span>lora</span></div>
     </a>
-    <nav class="main-nav" id="mainNav">
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="index.html" class="nav-link">Home</a>
       <a href="about.html" class="nav-link">About Us</a>
       <a href="gallery.html" class="nav-link">Gallery</a>
-      <a href="custom.html" class="nav-link active">Custom Order</a>
-      <a href="workshop.html" class="nav-link">Workshops & Kits</a>
+      <a href="custom.html" class="nav-link active" aria-current="page">Custom Order</a>
+      <a href="workshop.html" class="nav-link">Workshops &amp; DIY</a>
       <a href="reviews.html" class="nav-link">Reviews</a>
       <a href="faq.html" class="nav-link">FAQs</a>
       <a href="contact.html" class="nav-link">Contact</a>
     </nav>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="#4A382C" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
   </div>
 </header>
-<main>
+<main id="main-content">
 
 <div class="wrap" style="padding-top:60px;">
   <div class="section-head">
     <span class="eyebrow">Start your order</span>
-    <h2>Design your own piece</h2>
-    <p>Tell us what you're picturing — we'll turn it into something you can hold. This isn't a checkout, it's the start of a conversation.</p>
+    <h1>Design your own piece</h1>
+    <p>Tell us what you're picturing — from everlasting pipe cleaner bouquets to personalised hampers and charms. Every order starts as a conversation.</p>
   </div>
   <div class="custom-wrap">
     <div class="custom-info">
-      <h3>How it works</h3>
+      <h2>How it works</h2>
       <ul>
         <li><span class="step-num">1</span> Fill in your preferences below</li>
         <li><span class="step-num">2</span> Hit "Send My Request" — it opens WhatsApp with your details ready to send</li>
         <li><span class="step-num">3</span> We reply with ideas, timeline, and next steps directly in chat</li>
         <li><span class="step-num">4</span> Once you're happy, we start crafting</li>
       </ul>
-      <p style="margin-top:28px; font-size:0.85rem; color:var(--ink-soft);">Prefer Instagram? You're welcome to DM us your idea there instead — <a href="https://instagram.com/thevelora" target="_blank" rel="noopener" style="color:var(--gold); font-weight:600;">@thevelora</a>.</p>
+      <p style="margin-top:28px; font-size:0.9rem; color:var(--ink-soft);">Prefer Instagram? You're welcome to DM us your idea there instead — <a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" style="color:var(--gold-ink); font-weight:600; text-decoration:underline;" data-velora-ig data-velora-text="handle">@thevelora</a>.</p>
     </div>
     <div class="form-card">
       <form id="customForm">
@@ -76,38 +79,48 @@
         <div class="field">
           <label>What are you looking to make?</label>
           <div class="chip-select" id="productType">
-            <input type="radio" name="ptype" id="pt1" value="Jewellery / Accessories" checked><label for="pt1">Jewellery &amp; Accessories</label>
-            <input type="radio" name="ptype" id="pt2" value="Keychains & Charms"><label for="pt2">Keychains &amp; Charms</label>
-            <input type="radio" name="ptype" id="pt3" value="Resin Art"><label for="pt3">Resin Art</label>
-            <input type="radio" name="ptype" id="pt4" value="Personalised Gift"><label for="pt4">Personalised Gift</label>
-            <input type="radio" name="ptype" id="pt5" value="Something else"><label for="pt5">Something else</label>
+            <input type="radio" name="ptype" id="pt1" value="Bouquet" checked><label for="pt1">Bouquet</label>
+            <input type="radio" name="ptype" id="pt2" value="Bag Charm"><label for="pt2">Bag Charm</label>
+            <input type="radio" name="ptype" id="pt3" value="Keychain"><label for="pt3">Keychain</label>
+            <input type="radio" name="ptype" id="pt4" value="Fridge Magnet"><label for="pt4">Fridge Magnet</label>
+            <input type="radio" name="ptype" id="pt5" value="Charger Cable Protector"><label for="pt5">Charger Cable Protector</label>
+            <input type="radio" name="ptype" id="pt6" value="Curtain Tie"><label for="pt6">Curtain Tie</label>
+            <input type="radio" name="ptype" id="pt7" value="Frame"><label for="pt7">Frame</label>
+            <input type="radio" name="ptype" id="pt8" value="Pot"><label for="pt8">Pot</label>
+            <input type="radio" name="ptype" id="pt9" value="Gift Hamper"><label for="pt9">Gift Hamper</label>
+            <input type="radio" name="ptype" id="pt10" value="Something else"><label for="pt10">Something else</label>
           </div>
+        </div>
+
+        <div class="field" id="bouquetTypeField">
+          <label for="cBouquetType">Bouquet style</label>
+          <select id="cBouquetType">
+            <option value="Chocolate">Chocolate</option>
+            <option value="Customized" selected>Customized</option>
+            <option value="Mini">Mini</option>
+            <option value="Photo">Photo</option>
+          </select>
         </div>
 
         <div class="form-row">
           <div class="field">
-            <label for="cColor">Colour / theme preference</label>
-            <input type="text" id="cColor" placeholder="e.g. pastel peach, minimal gold">
+            <label for="cColor">Flower colours / theme</label>
+            <input type="text" id="cColor" placeholder="e.g. pastel peach, sunflower yellow, lilac">
           </div>
           <div class="field">
             <label for="cQty">Quantity</label>
-            <input type="text" id="cQty" placeholder="e.g. 1 piece, or set of 3">
+            <input type="text" id="cQty" placeholder="e.g. 1 bouquet, or set of 5">
           </div>
         </div>
 
         <div class="field">
-          <label for="cOccasion">Occasion (optional)</label>
-          <input type="text" id="cOccasion" placeholder="e.g. birthday gift, personal use, farewell">
-        </div>
-
-        <div class="field">
-          <label for="cBudget">Comfortable budget range</label>
-          <input type="text" id="cBudget" placeholder="e.g. ₹300–500 — we'll work with what suits you">
+          <label for="cOccasion">Occasion</label>
+          <input type="text" id="cOccasion" placeholder="e.g. birthday gift, graduation, farewell, thank-you">
         </div>
 
         <div class="field">
           <label for="cNotes">Describe your idea</label>
-          <textarea id="cNotes" placeholder="Tell us the details, inspiration, or reference you have in mind..."></textarea>
+          <textarea id="cNotes" placeholder="Tell us the flowers, wrapping colours, photos, chocolates, or details you have in mind..."></textarea>
         </div>
 
         <button type="submit" class="btn btn-whatsapp btn-block">Send My Request via WhatsApp</button>
@@ -123,31 +136,27 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <div class="brand-badge"><img src="./assets/logo.jpg" alt="Velora Logo">
-  <path d="M30 75 Q20 55 28 35 Q34 20 50 15" stroke="#B8935F" stroke-width="2.2" fill="none"/>
-  <ellipse cx="34" cy="30" rx="5" ry="9" fill="#B8935F" transform="rotate(-30 34 30)"/>
-  <ellipse cx="26" cy="45" rx="5" ry="9" fill="#B8935F" transform="rotate(-10 26 45)"/>
-  <ellipse cx="30" cy="60" rx="5" ry="9" fill="#B8935F" transform="rotate(20 30 60)"/>
-</svg></div>
-          <div class="brand-name" style="color:var(--white);">வே<span>lora</span></div>
+          <div class="brand-badge"><img src="images/logo.png" alt="The Velora logo" width="44" height="44"></div>
+          <div class="brand-name">வே<span>lora</span></div>
         </div>
-        <p class="desc">Affordable, fully-customisable handmade pieces — designed with you, made for you. Est. 8 December 2025.</p>
+        <p class="desc">Handmade pipe cleaner flowers, customised bouquets, creative gifts, DIY kits and workshops. Est. 8 December 2025.</p>
       </div>
       <div>
         <h5>Explore</h5>
         <ul>
           <li><a href="gallery.html">Gallery</a></li>
           <li><a href="custom.html">Custom Order</a></li>
-          <li><a href="workshop.html">Workshops &amp; Kits</a></li>
+          <li><a href="workshop.html#workshops">Workshops &amp; DIY</a></li>
+          <li><a href="workshop.html#diy-kits">DIY Kits</a></li>
           <li><a href="faq.html">FAQs</a></li>
         </ul>
       </div>
       <div>
         <h5>Say hello</h5>
         <ul>
-          <li><a href="mailto:hello@thevelora.com">hello@thevelora.com</a></li>
-          <li><a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener">@thevelora</a></li>
-          <li><a href="tel:+910000000000">+91 9941555151</a></li>
+          <li><a href="mailto:theveloragirl@gmail.com" data-velora-email>theveloragirl@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" data-velora-ig data-velora-text="handle">@thevelora</a></li>
+          <li><a href="tel:+919941555151" data-velora-phone>+91 9941555151</a></li>
         </ul>
       </div>
     </div>
@@ -156,30 +165,43 @@
 </footer>
 <script src="script.js"></script>
 <script>
-document.getElementById('customForm').addEventListener('submit', function(e){
-  e.preventDefault();
-  const name = document.getElementById('cName').value || 'there';
-  const contact = document.getElementById('cContact').value;
-  const ptype = document.querySelector('input[name="ptype"]:checked').value;
-  const color = document.getElementById('cColor').value || 'Not specified';
-  const qty = document.getElementById('cQty').value || 'Not specified';
-  const occasion = document.getElementById('cOccasion').value || 'Not specified';
-  const budget = document.getElementById('cBudget').value || 'Not specified';
-  const notes = document.getElementById('cNotes').value || 'Not specified';
+(() => {
+  const productTypeGroup = document.getElementById('productType');
+  const bouquetField = document.getElementById('bouquetTypeField');
+  const bouquetSelect = document.getElementById('cBouquetType');
 
-  const message = `Hi Velora! I'd like to place a custom order.\n\n`+
-    `Name: ${name}\n`+
-    `Preferred contact: ${contact}\n`+
-    `Product type: ${ptype}\n`+
-    `Colour/theme: ${color}\n`+
-    `Quantity: ${qty}\n`+
-    `Occasion: ${occasion}\n`+
-    `Budget range: ${budget}\n`+
-    `Details: ${notes}`;
+  function syncBouquetField() {
+    const selected = document.querySelector('input[name="ptype"]:checked')?.value;
+    bouquetField.hidden = selected !== 'Bouquet';
+  }
+  productTypeGroup.addEventListener('change', syncBouquetField);
+  syncBouquetField();
 
-  const waLink = `https://wa.me/910000000000?text=${encodeURIComponent(message)}`;
-  window.open(waLink, '_blank');
-});
+  document.getElementById('customForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('cName').value || 'there';
+    const contact = document.getElementById('cContact').value;
+    const ptype = document.querySelector('input[name="ptype"]:checked').value;
+    const bouquetStyle = ptype === 'Bouquet' ? ` (${bouquetSelect.value})` : '';
+    const color = document.getElementById('cColor').value || 'Not specified';
+    const qty = document.getElementById('cQty').value || 'Not specified';
+    const occasion = document.getElementById('cOccasion').value || 'Not specified';
+    const notes = document.getElementById('cNotes').value || 'Not specified';
+
+    const message = `Hi Velora! I'd like to place a custom order.\n\n`+
+      `Name: ${name}\n`+
+      `Preferred contact: ${contact}\n`+
+      `Product type: ${ptype}${bouquetStyle}\n`+
+      `Flower colours / theme: ${color}\n`+
+      `Quantity: ${qty}\n`+
+      `Occasion: ${occasion}\n`+
+      `Details: ${notes}`;
+
+    const waNumber = (window.VELORA && window.VELORA.whatsapp) || '919941555151';
+    const waLink = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+    window.open(waLink, '_blank', 'noopener');
+  });
+})();
 </script>
 </body>
 </html>

@@ -4,101 +4,328 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About Us — The Velora</title>
+<meta name="description" content="Established December 8, 2025, The Velora crafts handmade pipe cleaner flowers, customised bouquets, creative gifts, DIY kits, and workshops. Meet founder Pooja C.">
+<meta name="theme-color" content="#FBF5EE">
+<meta property="og:title" content="About Us — The Velora">
+<meta property="og:description" content="Our story from December 8, 2025, our mission with handmade pipe cleaner flowers, bouquets, DIY kits and workshops, and meet founder Pooja C.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/logo.png">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600;700&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Figtree:wght@300..700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,100,400..700;1,9..144,100,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="site-header">
   <div class="nav-inner">
     <a href="index.html" class="brand">
       <div class="brand-badge">
-        <img src="./assets/logo.jpg" alt="Velora Logo">
+        <img src="images/logo.png" alt="The Velora logo" width="44" height="44">
       </div>
       <div class="brand-name">வே<span>lora</span></div>
     </a>
-    <nav class="main-nav" id="mainNav">
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="index.html" class="nav-link">Home</a>
-      <a href="about.html" class="nav-link active">About Us</a>
+      <a href="about.html" class="nav-link active" aria-current="page">About Us</a>
       <a href="gallery.html" class="nav-link">Gallery</a>
       <a href="custom.html" class="nav-link">Custom Order</a>
-      <a href="workshop.html" class="nav-link">Workshops & Kits</a>
+      <a href="workshop.html" class="nav-link">Workshops &amp; DIY</a>
       <a href="reviews.html" class="nav-link">Reviews</a>
       <a href="faq.html" class="nav-link">FAQs</a>
       <a href="contact.html" class="nav-link">Contact</a>
     </nav>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="#4A382C" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
   </div>
 </header>
-<main>
 
-<div class="wrap" style="padding-top:60px;">
-  <div class="section-head">
-    <span class="eyebrow">Our story</span>
-    <h2>Small studio. Big heart.</h2>
-  </div>
-  <div class="about-grid">
-    
-    <div class="about-visual" style="border-radius: 50%; aspect-ratio: 1/1; padding: 0; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--white);">
-      <img src="./assets/logo.jpg" alt="Velora Logo" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.4);">
-    </div>
-
-    <div class="about-copy">
-      <p class="lede">The வேlora started on 8th December 2025 with one simple idea: elegant, made-to-order pieces shouldn't cost a month's allowance.</p>
-      <p>We build every piece for the people who actually wear and gift them most — teenagers and college students who want something that feels personal, not mass-produced. That's why customisation sits at the centre of everything we make, and why our pricing is built around real student budgets, not premium markups.</p>
-      <p>No two orders look the same, because no two people are. You bring the idea, the colours, the vibe — we bring the craft.</p>
-      
-      <p style="margin-top: 18px; font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--ink);">
-        <em>— Pooja, Founder of The வேlora</em>
-      </p>
-
-      <div class="value-list">
-        <div class="value-item"><span class="value-dot"></span><div><strong>Affordability first</strong><span>Premium look, honest pricing</span></div></div>
-        <div class="value-item"><span class="value-dot"></span><div><strong>Made for you</strong><span>Every piece is fully customisable</span></div></div>
-        <div class="value-item"><span class="value-dot"></span><div><strong>Real conversations</strong><span>You DM us, we design together</span></div></div>
-        <div class="value-item"><span class="value-dot"></span><div><strong>Learn & make</strong><span>DIY kits for the hands-on crowd</span></div></div>
+<main id="main-content">
+  <section class="about-intro">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="about-logo-badge">
+          <img src="images/logo.png" alt="The Velora round brand logo" width="76" height="76">
+        </div>
+        <span class="eyebrow">About The Velora</span>
+        <h1>Every beautiful journey begins with a little inspiration.</h1>
+        <p>A handmade creative brand that celebrates creativity, craftsmanship and meaningful gifting. Established December 8, 2025.</p>
       </div>
     </div>
+  </section>
 
+  <!-- Pinned Horizontal-Scroll Showcase -->
+  <section class="stall-outer" id="stallOuter" aria-label="About The Velora story showcase">
+    <div class="stall-sticky" id="stallSticky">
+      <div class="stall-track" id="stallTrack">
+
+        <article class="stall-panel" data-panel="0">
+          <div class="stall-media">
+            <picture>
+              <source srcset="images/about/panel-1.webp" type="image/webp">
+              <img src="images/about/panel-1.jpg" alt="Handmade pipe cleaner flowers and early creations at The Velora" width="1200" height="900">
+            </picture>
+          </div>
+          <div class="stall-copy">
+            <span class="stall-step">01 · Dec 8, 2025</span>
+            <h2>Where it began</h2>
+            <p>The Velora is a handmade creative brand that celebrates the beauty of creativity, craftsmanship and meaningful gifting. Established on December 8, 2025, The Velora began with a simple thought – to turn a creative interest into something of our own.</p>
+          </div>
+        </article>
+
+        <article class="stall-panel" data-panel="1">
+          <div class="stall-media">
+            <picture>
+              <source srcset="images/about/panel-2.webp" type="image/webp">
+              <img src="images/about/panel-2.jpg" alt="The inspiration behind starting The Velora during an entrepreneurship course" width="1200" height="900" loading="lazy">
+            </picture>
+          </div>
+          <div class="stall-copy">
+            <span class="stall-step">02 · The spark</span>
+            <h2>The inspiration</h2>
+            <p>The idea of starting a venture took shape during our entrepreneurship course under the guidance of Dr. S. Narayanan. His words encouraged us to look beyond theoretical learning and experience entrepreneurship ourselves. His motivation to take initiative, start small and gradually build something of our own planted the first seed of an idea in our minds. That inspiration eventually turned into our decision to begin The Velora.</p>
+          </div>
+        </article>
+
+        <article class="stall-panel" data-panel="2">
+          <div class="stall-media">
+            <picture>
+              <source srcset="images/about/panel-3.webp" type="image/webp">
+              <img src="images/about/panel-3.jpg" alt="Early steps and refreshed chapter of The Velora" width="1200" height="900" loading="lazy">
+            </picture>
+          </div>
+          <div class="stall-copy">
+            <span class="stall-step">03 · Growing forward</span>
+            <h2>A small beginning</h2>
+            <p>With a small beginning and a willingness to learn, we decided to turn that inspiration into reality. My 12th-standard scholarship money became our first investment, marking the beginning of what would eventually become The Velora.</p>
+            <p>What started as a collaborative venture gradually entered a new chapter. After March 2026, The Velora continued under individual management, with a refreshed visual identity while retaining the original name that held so many memories.</p>
+          </div>
+        </article>
+
+        <article class="stall-panel" data-panel="3">
+          <div class="stall-media">
+            <picture>
+              <source srcset="images/about/panel-4.webp" type="image/webp">
+              <img src="images/about/panel-4.jpg" alt="Handmade pipe cleaner bouquets, creative gifts, hampers, and DIY craft kits" width="1200" height="900" loading="lazy">
+            </picture>
+          </div>
+          <div class="stall-copy">
+            <span class="stall-step">04 · Our craft</span>
+            <h2>What we do today</h2>
+            <p>Today, The Velora specialises in handmade pipe cleaner flowers, customised bouquets, creative gifts, hampers and other handmade creations. We also aim to make creativity accessible through DIY kits, raw materials and creative experiences.</p>
+            <div class="stall-chips">
+              <a href="workshop.html#diy-kits" class="stall-chip">DIY Kits</a>
+              <a href="workshop.html#workshops" class="stall-chip">Workshops</a>
+              <a href="workshop.html#raw-materials" class="stall-chip">Raw Materials</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="stall-panel" data-panel="4">
+          <div class="stall-media">
+            <picture>
+              <source srcset="images/about/panel-5.webp" type="image/webp">
+              <img src="images/about/panel-5.jpg" alt="Custom pipe cleaner flowers wrapped as thoughtful keepsakes" width="1200" height="900" loading="lazy">
+            </picture>
+          </div>
+          <div class="stall-copy">
+            <span class="stall-step">05 · With care</span>
+            <h2>Our belief</h2>
+            <p>At The Velora, we believe handmade creations carry emotions that go beyond their appearance. Every flower is made with care, every order carries a thought, and every creation has the potential to become a beautiful memory.</p>
+            <p class="stall-closing-quote">What began as a little idea has grown into a journey of creativity, learning and perseverance. And this is only the beginning.</p>
+            <div class="stall-cta-row">
+              <a href="custom.html" class="btn btn-primary">Design Your Piece</a>
+              <a href="https://wa.me/919941555151" target="_blank" rel="noopener" class="btn btn-whatsapp" data-velora-wa="Hi Velora! I'd love to chat about a custom piece.">Chat on WhatsApp</a>
+              <a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" class="btn btn-insta" data-velora-ig>Instagram</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="stall-hud" aria-label="Story progress">
+        <div class="stall-dots" id="stallDots"></div>
+        <div class="stall-bar-wrap" aria-hidden="true">
+          <div class="stall-bar-fill" id="stallBarFill"></div>
+        </div>
+        <span class="stall-counter" id="stallCounter">1 / 5</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About the Founder -->
+  <section class="founder-section" id="founder">
+    <div class="wrap founder-grid">
+      <div class="founder-photo-wrap">
+        <div class="founder-arch" data-initial="P">
+          <picture>
+            <source srcset="images/about/founder.webp" type="image/webp">
+            <img src="images/about/founder.jpg" alt="Pooja C, founder of The Velora" width="800" height="1000" loading="lazy">
+          </picture>
+        </div>
+      </div>
+
+      <div class="founder-bio">
+        <span class="eyebrow">Meet the founder</span>
+        <h2>About the Founder</h2>
+        <p class="founder-subtitle">A student with a dream, a creative mind and a willingness to explore.</p>
+        <p class="founder-name-line">Pooja C · Founder, The Velora</p>
+
+        <p>Pooja C is the founder of The Velora and an undergraduate Economics student with a strong interest in creativity, entrepreneurship and social development.</p>
+
+        <p>She believes that education is not limited to classrooms and that some of the most valuable lessons come from stepping outside familiar boundaries and experiencing things firsthand.</p>
+
+        <p>Her journey as a student entrepreneur has given her opportunities to explore creativity, understand business, interact with customers, manage responsibilities and learn through real-world experiences. Balancing academics and entrepreneurship has taught her patience, independence, decision-making and the importance of consistency.</p>
+
+        <p>Beyond entrepreneurship, Pooja carries a long-standing ambition of becoming an Indian Administrative Service (IAS) officer. With a desire to contribute meaningfully to society, she continues working towards that bigger dream while exploring different opportunities that help her grow as an individual.</p>
+
+        <p>She believes that pursuing one dream should never stop someone from discovering other abilities, taking new initiatives or creating something meaningful along the way.</p>
+
+        <blockquote class="founder-quote-card">
+          "For her, being an entrepreneur is not about having everything figured out; it is about having the courage to begin, the patience to learn and the determination to keep going."
+        </blockquote>
+
+        <p class="founder-closing">She is still learning, still dreaming and still growing – believing that every little experience today contributes to the person she hopes to become tomorrow.</p>
+      </div>
+    </div>
+  </section>
 </main>
+
 <footer>
   <div class="wrap">
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
           <div class="brand-badge">
-            <img src="./assets/logo.jpg" alt="Velora Logo">
+            <img src="images/logo.png" alt="The Velora logo" width="44" height="44">
           </div>
-          <div class="brand-name" style="color:var(--white);">வே<span>lora</span></div>
+          <div class="brand-name">வே<span>lora</span></div>
         </div>
-        <p class="desc">Affordable, fully-customisable handmade pieces — designed with you, made for you. Est. 8 December 2025.</p>
+        <p class="desc">Handmade pipe cleaner flowers, customised bouquets, creative gifts, DIY kits and workshops. Est. 8 December 2025.</p>
       </div>
       <div>
         <h5>Explore</h5>
         <ul>
           <li><a href="gallery.html">Gallery</a></li>
           <li><a href="custom.html">Custom Order</a></li>
-          <li><a href="workshop.html">Workshops &amp; Kits</a></li>
+          <li><a href="workshop.html#workshops">Workshops &amp; DIY</a></li>
+          <li><a href="workshop.html#diy-kits">DIY Kits</a></li>
           <li><a href="faq.html">FAQs</a></li>
         </ul>
       </div>
       <div>
         <h5>Say hello</h5>
         <ul>
-          <li><a href="mailto:hello@thevelora.com">hello@thevelora.com</a></li>
-          <li><a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener">@thevelora</a></li>
-          <li><a href="tel:+910000000000">+91 9941555151</a></li>
+          <li><a href="mailto:theveloragirl@gmail.com" data-velora-email>theveloragirl@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" data-velora-ig data-velora-text="handle">@thevelora</a></li>
+          <li><a href="tel:+919941555151" data-velora-phone>+91 9941555151</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">© 2026 The Velora. All pieces made with care.</div>
   </div>
 </footer>
-<script src="script.js"></script>
 
+<script src="script.js"></script>
+<script>
+(() => {
+  const outer = document.getElementById('stallOuter');
+  const sticky = document.getElementById('stallSticky');
+  const track = document.getElementById('stallTrack');
+  const dotsWrap = document.getElementById('stallDots');
+  const barFill = document.getElementById('stallBarFill');
+  const counter = document.getElementById('stallCounter');
+  if (!outer || !sticky || !track) return;
+
+  const panels = Array.from(track.querySelectorAll('.stall-panel'));
+  const total = panels.length;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  dotsWrap.innerHTML = panels.map((_, i) =>
+    `<button type="button" class="stall-dot ${i === 0 ? 'active' : ''}" data-idx="${i}" aria-label="Jump to slide ${i + 1} of ${total}"></button>`
+  ).join('');
+  const dots = Array.from(dotsWrap.querySelectorAll('.stall-dot'));
+
+  function getStickyTop() {
+    const header = document.querySelector('header.site-header');
+    return header ? header.getBoundingClientRect().height : 72;
+  }
+
+  function layout() {
+    if (reducedMotion.matches) {
+      track.style.transform = 'none';
+      return;
+    }
+    const headerH = Math.round(getStickyTop());
+    outer.style.setProperty('--header-h', `${headerH}px`);
+
+    panels.forEach((panel) => {
+      const copy = panel.querySelector('.stall-copy');
+      if (!copy) return;
+      const canScroll = copy.scrollHeight > copy.clientHeight + 2;
+      copy.classList.toggle('has-scroll-fade', canScroll);
+      copy.classList.toggle('is-scrolled-end', !canScroll || (copy.scrollTop + copy.clientHeight >= copy.scrollHeight - 4));
+    });
+
+    update();
+  }
+
+  panels.forEach((panel) => {
+    const copy = panel.querySelector('.stall-copy');
+    if (!copy) return;
+    copy.addEventListener('scroll', () => {
+      const atEnd = copy.scrollTop + copy.clientHeight >= copy.scrollHeight - 4;
+      copy.classList.toggle('is-scrolled-end', atEnd);
+    }, { passive: true });
+  });
+
+  let rafId = null;
+  function update() {
+    rafId = null;
+    if (reducedMotion.matches) {
+      track.style.transform = 'none';
+      return;
+    }
+    const rect = outer.getBoundingClientRect();
+    const headerH = getStickyTop();
+    const scrollable = outer.offsetHeight - sticky.offsetHeight;
+    if (scrollable <= 0) return;
+
+    const scrolled = headerH - rect.top;
+    const progress = Math.min(1, Math.max(0, scrolled / scrollable));
+    const maxShift = Math.max(0, track.scrollWidth - sticky.clientWidth);
+
+    track.style.transform = `translate3d(${-progress * maxShift}px, 0, 0)`;
+
+    const activeIdx = Math.min(total - 1, Math.max(0, Math.round(progress * (total - 1))));
+    dots.forEach((d, idx) => d.classList.toggle('active', idx === activeIdx));
+    if (barFill) barFill.style.width = `${(progress * 100).toFixed(2)}%`;
+    if (counter) counter.textContent = `${activeIdx + 1} / ${total}`;
+  }
+
+  function requestUpdate() {
+    if (rafId === null) rafId = requestAnimationFrame(update);
+  }
+
+  dotsWrap.addEventListener('click', (e) => {
+    const btn = e.target.closest('.stall-dot');
+    if (!btn || reducedMotion.matches) return;
+    const idx = Number(btn.dataset.idx);
+    const headerH = getStickyTop();
+    const outerTop = window.scrollY + outer.getBoundingClientRect().top;
+    const scrollable = outer.offsetHeight - sticky.offsetHeight;
+    const targetY = outerTop - headerH + (idx / (total - 1)) * scrollable;
+    window.scrollTo({ top: targetY, behavior: 'smooth' });
+  });
+
+  window.addEventListener('scroll', requestUpdate, { passive: true });
+  window.addEventListener('resize', layout);
+  reducedMotion.addEventListener('change', layout);
+  layout();
+})();
+</script>
 </body>
 </html>

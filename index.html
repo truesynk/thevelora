@@ -4,48 +4,52 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Home — The Velora</title>
+<meta name="description" content="The Velora creates handmade pipe cleaner flowers, customised bouquets, creative gifts, hampers, DIY kits, raw materials, and workshops — ordered with you over DM.">
+<meta name="theme-color" content="#FBF5EE">
+<meta property="og:title" content="The Velora — Handmade Pipe Cleaner Flowers, Bouquets & Gifts">
+<meta property="og:description" content="Everlasting handmade pipe cleaner flowers, customised bouquets, gift hampers, DIY kits, and workshops — every order starts with a DM.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/logo.png">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600;700&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Figtree:wght@300..700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,100,400..700;1,9..144,100,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="site-header">
   <div class="nav-inner">
     <a href="index.html" class="brand">
       <div class="brand-badge">
-        <img src="./assets/logo.jpg" alt="Velora Logo">
-  <path d="M30 75 Q20 55 28 35 Q34 20 50 15" stroke="#B8935F" stroke-width="2.2" fill="none"/>
-  <ellipse cx="34" cy="30" rx="5" ry="9" fill="#B8935F" transform="rotate(-30 34 30)"/>
-  <ellipse cx="26" cy="45" rx="5" ry="9" fill="#B8935F" transform="rotate(-10 26 45)"/>
-  <ellipse cx="30" cy="60" rx="5" ry="9" fill="#B8935F" transform="rotate(20 30 60)"/>
-</svg></div>
+        <img src="images/logo.png" alt="The Velora logo" width="44" height="44">
+      </div>
       <div class="brand-name">வே<span>lora</span></div>
     </a>
-    <nav class="main-nav" id="mainNav">
-      <a href="index.html" class="nav-link active">Home</a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html" class="nav-link active" aria-current="page">Home</a>
       <a href="about.html" class="nav-link">About Us</a>
       <a href="gallery.html" class="nav-link">Gallery</a>
       <a href="custom.html" class="nav-link">Custom Order</a>
-      <a href="workshop.html" class="nav-link">Workshops & Kits</a>
+      <a href="workshop.html" class="nav-link">Workshops &amp; DIY</a>
       <a href="reviews.html" class="nav-link">Reviews</a>
       <a href="faq.html" class="nav-link">FAQs</a>
       <a href="contact.html" class="nav-link">Contact</a>
     </nav>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="#4A382C" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
   </div>
 </header>
-<main>
+<main id="main-content">
 
 <div class="hero">
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow">Handmade in small batches</span>
-      <h1>Pieces made<br>just for <em>you</em></h1>
-      <p class="lede">The Velora creates affordable, made-to-order accessories and craft pieces — designed around your taste, not a price tag. Every order starts with a conversation, not a checkout page.</p>
+      <h1 style="font-size:clamp(2.25rem, 4.1vw, 3.45rem);">Handmade pipe cleaner flowers, bouquets &amp; gifts, made just for <em>you</em></h1>
+      <p class="lede">The Velora crafts everlasting pipe cleaner blooms, customised bouquets, hampers, and thoughtful handmade gifts — designed around your occasion, colours, and story.</p>
       <div class="hero-actions">
         <a href="custom.html" class="btn btn-primary">Design Your Piece</a>
         <a href="gallery.html" class="btn btn-ghost">See Our Work</a>
@@ -57,18 +61,29 @@
       </div>
     </div>
     <div class="hero-visual">
-      <div class="hero-ring"></div>
-      <div class="hero-badge">
-        <img src="./assets/logo.jpg" alt="Velora Logo">
-          <path d="M40 82 Q22 55 33 30 Q40 12 62 8" stroke="#B8935F" stroke-width="2" fill="none"/>
-          <ellipse cx="45" cy="20" rx="6" ry="11" fill="#B8935F" transform="rotate(-25 45 20)"/>
-          <ellipse cx="35" cy="38" rx="6" ry="11" fill="#E0B88A" transform="rotate(-8 35 38)"/>
-          <ellipse cx="30" cy="56" rx="6" ry="11" fill="#B8935F" transform="rotate(15 30 56)"/>
-          <ellipse cx="35" cy="72" rx="6" ry="11" fill="#E0B88A" transform="rotate(35 35 72)"/>
-        </svg>
+      <div class="hero-collage">
+        <div class="hero-collage-card card-1">
+          <picture>
+            <source srcset="images/hero/hero-1.webp" type="image/webp">
+            <img src="images/hero/hero-1.jpg" alt="Customised handmade pipe cleaner flower bouquet wrapped in pastel paper" width="800" height="1000" fetchpriority="high">
+          </picture>
+        </div>
+        <div class="hero-collage-card card-2">
+          <picture>
+            <source srcset="images/hero/hero-2.webp" type="image/webp">
+            <img src="images/hero/hero-2.jpg" alt="Everlasting pipe cleaner blossoms arranged in soft blush and peach shades" width="800" height="800" fetchpriority="high">
+          </picture>
+        </div>
+        <div class="hero-collage-card card-3">
+          <picture>
+            <source srcset="images/hero/hero-3.webp" type="image/webp">
+            <img src="images/hero/hero-3.jpg" alt="Handmade gift hamper with pipe cleaner blooms and personalised keepsakes" width="800" height="1000" fetchpriority="high">
+          </picture>
+        </div>
+        <div class="hero-logo-seal">
+          <img src="images/logo.png" alt="The Velora circular botanical emblem" width="96" height="96">
+        </div>
       </div>
-      <div class="floaty" style="width:90px;height:90px; top:-10px; right:10px;"></div>
-      <div class="floaty" style="width:50px;height:50px; bottom:10px; left:-10px;"></div>
     </div>
   </div>
 </div>
@@ -85,18 +100,18 @@
   <div class="wrap feature-grid">
     <div class="feature-card">
       <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 21c-4-3-8-6.5-8-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 4.5-4 8-8 11 -0.7 0.5 -1.3 0.5-2 0z"/></svg></div>
-      <h4>Made For Students</h4>
-      <p>Fair, honest pricing built for teenagers and college budgets — never a compromise on care.</p>
+      <h3>Everlasting flowers</h3>
+      <p>Handmade pipe cleaner flowers that never wilt — staying bright and meaningful for years.</p>
     </div>
     <div class="feature-card">
       <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></div>
-      <h4>Fully Customisable</h4>
-      <p>Colours, sizes, initials, themes — you choose, we handcraft it around your idea.</p>
+      <h3>Fully customisable</h3>
+      <p>Colours, photos, themes, and hampers made around your idea and recipient.</p>
     </div>
     <div class="feature-card">
       <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.5A8.38 8.38 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5z"/></svg></div>
-      <h4>DM, Don't Checkout</h4>
-      <p>Every order is a real conversation on WhatsApp or Instagram — no confusing carts.</p>
+      <h3>DM, don't checkout</h3>
+      <p>Every order starts as a real conversation on WhatsApp or Instagram — no confusing carts.</p>
     </div>
   </div>
 </section>
@@ -106,7 +121,7 @@
     <div class="section-head">
       <span class="eyebrow">A peek at the work</span>
       <h2>Recently handcrafted</h2>
-      <p>A small sample from our gallery — see the full collection and past client work on the Gallery page.</p>
+      <p>A small sample from our gallery — see bouquets, charms, hampers, and past client work on the Gallery page.</p>
     </div>
     <div class="gallery-grid" id="homePreview"></div>
     <div class="gallery-more">
@@ -115,11 +130,47 @@
   </div>
 </section>
 
-<section style="background:var(--blush);">
+<section class="diy-teaser">
+  <div class="wrap diy-teaser-grid">
+    <div>
+      <span class="eyebrow">Hands-on creativity</span>
+      <h2 style="margin-top:12px;">Learn to make it yourself</h2>
+      <p style="margin-top:14px; color:var(--ink-soft);">Want to try crafting everlasting pipe cleaner flowers with friends, host a group session, or restock your studio supplies? Explore everything we offer beyond ready-made gifts.</p>
+      <div style="margin-top:24px;">
+        <a href="workshop.html" class="btn btn-primary">Explore Workshops &amp; DIY</a>
+      </div>
+    </div>
+    <div class="diy-teaser-links">
+      <a href="workshop.html#workshops" class="diy-mini-link">
+        <div>
+          <strong>Workshops</strong>
+          <span>Offline &amp; online guided sessions for schools, teams, and groups</span>
+        </div>
+        <span class="diy-mini-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="workshop.html#diy-kits" class="diy-mini-link">
+        <div>
+          <strong>DIY Kits</strong>
+          <span>Everything packed to craft your own everlasting blooms at home</span>
+        </div>
+        <span class="diy-mini-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="workshop.html#raw-materials" class="diy-mini-link">
+        <div>
+          <strong>Raw Materials</strong>
+          <span>Pipe cleaners, floral wires, tapes, wrapping sheets &amp; bulk supplies</span>
+        </div>
+        <span class="diy-mini-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--ivory-deep); border-top:1px solid var(--line);">
   <div class="wrap" style="text-align:center;">
-    <span class="eyebrow" style="justify-content:center;">Loved by our customers</span>
-    <h2 style="margin-top:14px;">"Affordable, and it actually<br>looked exactly how I imagined."</h2>
-    <p style="margin-top:20px; color:var(--ink-soft);">— Priya, College Student</p>
+    <span class="eyebrow" style="justify-content:center;">Kind words</span>
+    <h2 class="quote-feature">"The customised bouquet turned out even sweeter than I pictured — and it's still bright on my desk."</h2>
+    <p style="margin-top:20px; color:var(--ink-soft);">— Priya, Sample Review</p>
     <div style="margin-top:36px;">
       <a href="reviews.html" class="btn btn-primary">Read More Reviews</a>
     </div>
@@ -132,70 +183,50 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <div class="brand-badge"><img src="./assets/logo.jpg" alt="Velora Logo">
-  <path d="M30 75 Q20 55 28 35 Q34 20 50 15" stroke="#B8935F" stroke-width="2.2" fill="none"/>
-  <ellipse cx="34" cy="30" rx="5" ry="9" fill="#B8935F" transform="rotate(-30 34 30)"/>
-  <ellipse cx="26" cy="45" rx="5" ry="9" fill="#B8935F" transform="rotate(-10 26 45)"/>
-  <ellipse cx="30" cy="60" rx="5" ry="9" fill="#B8935F" transform="rotate(20 30 60)"/>
-</svg></div>
-          <div class="brand-name" style="color:var(--white);">வே<span>lora</span></div>
+          <div class="brand-badge"><img src="images/logo.png" alt="The Velora logo" width="44" height="44"></div>
+          <div class="brand-name">வே<span>lora</span></div>
         </div>
-        <p class="desc">Affordable, fully-customisable handmade pieces — designed with you, made for you. Est. 8 December 2025.</p>
+        <p class="desc">Handmade pipe cleaner flowers, customised bouquets, creative gifts, DIY kits and workshops. Est. 8 December 2025.</p>
       </div>
       <div>
         <h5>Explore</h5>
         <ul>
           <li><a href="gallery.html">Gallery</a></li>
           <li><a href="custom.html">Custom Order</a></li>
-          <li><a href="workshop.html">Workshops &amp; Kits</a></li>
+          <li><a href="workshop.html#workshops">Workshops &amp; DIY</a></li>
+          <li><a href="workshop.html#diy-kits">DIY Kits</a></li>
           <li><a href="faq.html">FAQs</a></li>
         </ul>
       </div>
       <div>
         <h5>Say hello</h5>
         <ul>
-          <li><a href="mailto:hello@thevelora.com">hello@thevelora.com</a></li>
-          <li><a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener">@thevelora</a></li>
-          <li><a href="tel:+910000000000">+91 9941555151</a></li>
+          <li><a href="mailto:theveloragirl@gmail.com" data-velora-email>theveloragirl@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" data-velora-ig data-velora-text="handle">@thevelora</a></li>
+          <li><a href="tel:+919941555151" data-velora-phone>+91 9941555151</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">© 2026 The Velora. All pieces made with care.</div>
   </div>
 </footer>
+<script src="js/gallery-data.js"></script>
 <script src="script.js"></script>
 <script>
+const previewItems = (window.VELORA_GALLERY || []).slice(0, 3);
 
-function leafSVG(color){
-  return `<svg viewBox="0 0 100 100" fill="none"><path d="M35 80 Q20 55 30 30 Q38 12 60 8" stroke="${color}" stroke-width="2.2" fill="none"/>
-  <ellipse cx="42" cy="22" rx="7" ry="13" fill="${color}" transform="rotate(-25 42 22)"/>
-  <ellipse cx="30" cy="42" rx="7" ry="13" fill="${color}" transform="rotate(-5 30 42)" opacity="0.75"/>
-  <ellipse cx="26" cy="62" rx="7" ry="13" fill="${color}" transform="rotate(20 26 62)"/>
-  </svg>`;
+function cardHTML(item) {
+  const catLabel = item.subtype ? `${item.category} · ${item.subtype}` : item.category;
+  return `<article class="gallery-card" data-cat="${item.category}">
+    <a href="gallery.html?item=${encodeURIComponent(item.id)}" class="gallery-card-btn">
+      <div class="gallery-media">${veloraPictureHTML(item.image, item.title + ' — ' + item.category, { width: 800, height: 800, lazy: true })}</div>
+      <div class="info"><span class="tag">${catLabel}</span><h3>${item.title}</h3></div>
+    </a>
+  </article>`;
 }
 
-
-const galleryItems = [
-  {cat:'Jewellery', tag:'Jewellery', title:'Beaded Initial Bracelet', color:'#F0BFA0'},
-  {cat:'Keychains', tag:'Keychains', title:'Pastel Charm Keyring', color:'#F5E3D8'},
-  {cat:'Resin', tag:'Resin Art', title:'Pressed-Flower Coaster Set', color:'#E29C74'},
-  {cat:'Jewellery', tag:'Jewellery', title:'Layered Chain Necklace', color:'#D8B98A'},
-  {cat:'Gifts', tag:'Personalised Gift', title:'Custom Name Tag', color:'#F0BFA0'},
-  {cat:'Resin', tag:'Resin Art', title:'Ocean Wave Bookmark', color:'#F5E3D8'},
-  {cat:'Keychains', tag:'Keychains', title:'Mini Bow Keychain', color:'#E29C74'},
-  {cat:'Jewellery', tag:'Jewellery', title:'Birthstone Ring', color:'#D8B98A'},
-  {cat:'Gifts', tag:'Personalised Gift', title:'Photo Charm Set', color:'#F0BFA0'},
-];
-
-
-function cardHTML(item){
-  return `<div class="gallery-card" data-cat="${item.cat}">
-    <div class="gallery-media" style="background:${item.color}22;">${leafSVG(item.color)}</div>
-    <div class="info"><span class="tag">${item.tag}</span><h4>${item.title}</h4></div>
-  </div>`;
-}
-
-document.getElementById('homePreview').innerHTML = galleryItems.slice(0,3).map(cardHTML).join('');
+document.getElementById('homePreview').innerHTML = previewItems.map(cardHTML).join('');
+if (window.veloraSweepImages) window.veloraSweepImages();
 </script>
 </body>
 </html>

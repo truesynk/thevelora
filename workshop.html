@@ -3,131 +3,340 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Workshops & Kits — The Velora</title>
+<title>Workshops &amp; DIY — The Velora</title>
+<meta name="description" content="Explore The Velora's offline and online pipe cleaner flower workshops, DIY kits, and raw materials for creators, students, and events.">
+<meta name="theme-color" content="#FBF5EE">
+<meta property="og:title" content="Workshops, DIY Kits & Raw Materials — The Velora">
+<meta property="og:description" content="Learn to craft handmade pipe cleaner flowers at our workshops, pick up a DIY kit, or enquire about raw materials and craft supplies.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/logo.png">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600;700&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Figtree:wght@300..700&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,100,400..700;1,9..144,100,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="site-header">
   <div class="nav-inner">
     <a href="index.html" class="brand">
       <div class="brand-badge">
-        <img src="./assets/logo.jpg" alt="Velora Logo">
+        <img src="images/logo.png" alt="The Velora logo" width="44" height="44">
       </div>
       <div class="brand-name">வே<span>lora</span></div>
     </a>
-    <nav class="main-nav" id="mainNav">
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="index.html" class="nav-link">Home</a>
       <a href="about.html" class="nav-link">About Us</a>
       <a href="gallery.html" class="nav-link">Gallery</a>
       <a href="custom.html" class="nav-link">Custom Order</a>
-      <a href="workshop.html" class="nav-link active">Workshops & Kits</a>
+      <a href="workshop.html" class="nav-link active" aria-current="page">Workshops &amp; DIY</a>
       <a href="reviews.html" class="nav-link">Reviews</a>
       <a href="faq.html" class="nav-link">FAQs</a>
       <a href="contact.html" class="nav-link">Contact</a>
     </nav>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="#4A382C" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
   </div>
 </header>
-<main>
 
-<div class="wrap" style="padding-top:60px;">
-  <div class="workshop-hero">
-    <div>
-      <span class="eyebrow">Learn &amp; create</span>
-      <h2>Workshops, DIY kits<br>&amp; raw materials</h2>
-      <p style="margin-top:18px; color:var(--ink-soft); max-width:460px;">Not just for buying — for making. Whether you want a guided workshop or a kit to try at home, we've made it simple to start creating your own pieces.</p>
-      <div style="margin-top:28px;">
-        <a href="contact.html" class="btn btn-primary">Ask About Availability</a>
+<main id="main-content">
+  <section class="ws-hero">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Learn &amp; create</span>
+        <h1>Workshops, DIY kits &amp; raw materials</h1>
+        <p>Create something beautiful with your own hands.</p>
       </div>
     </div>
-    
-    <div style="display: flex; justify-content: center; align-items: center;">
-      <div style="width: 280px; height: 280px; border-radius: 50%; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--white);">
-        <img src="./assets/logo.jpg" alt="Velora Logo" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.4);">
+  </section>
+
+  <!-- Sticky Sub-Navigation -->
+  <nav class="ws-subnav" id="wsSubnav" aria-label="Workshops and DIY sections">
+    <div class="ws-subnav-inner">
+      <a href="#workshops" class="ws-pill active" data-target="workshops">Workshops</a>
+      <a href="#diy-kits" class="ws-pill" data-target="diy-kits">DIY Kits</a>
+      <a href="#raw-materials" class="ws-pill" data-target="raw-materials">Raw Materials</a>
+    </div>
+  </nav>
+
+  <!-- Section 1: Workshops -->
+  <section class="ws-section" id="workshops">
+    <div class="wrap ws-split">
+      <div class="ws-media-col">
+        <div class="ws-media">
+          <picture>
+            <source srcset="images/workshop/workshops.webp" type="image/webp">
+            <img src="images/workshop/workshops.jpg" alt="Hands-on pipe cleaner flower-making workshop hosted by The Velora" width="900" height="675" fetchpriority="high">
+          </picture>
+        </div>
+      </div>
+
+      <div class="ws-copy">
+        <h2>Workshops</h2>
+        <p class="ws-subheading">Let's create something beautiful together!</p>
+        <p class="ws-intro">Looking for a fun, creative and memorable activity for your next gathering? The Velora offers customised offline and online pipe cleaner flower-making workshops for schools, colleges, apartment communities, corporate teams and private groups.</p>
+
+        <div class="ws-cards-2">
+          <div class="ws-card">
+            <h3>Offline workshops</h3>
+            <p>We bring the creativity to your venue! Whether it's a school event, apartment celebration, corporate gathering or a special occasion, we can organise a hands-on creative session for your group.</p>
+          </div>
+          <div class="ws-card">
+            <h3>Online workshops</h3>
+            <p>Can't join us in person? No worries! Learn the art of making beautiful pipe cleaner flowers through our online interactive workshops, wherever you are.</p>
+          </div>
+        </div>
+
+        <h3 class="ws-subblock-title">Perfect for</h3>
+        <div class="ws-chips">
+          <span class="ws-chip">Children's Day celebrations</span>
+          <span class="ws-chip">Teachers' Day celebrations</span>
+          <span class="ws-chip">Women's Day events</span>
+          <span class="ws-chip">School and college activities</span>
+          <span class="ws-chip">Apartment community gatherings</span>
+          <span class="ws-chip">Corporate team activities</span>
+          <span class="ws-chip">Friends' groups and private celebrations</span>
+        </div>
+
+        <div class="ws-cta-box">
+          <h3>Interested in hosting a workshop?</h3>
+          <p>Whether online or offline, we'd love to create something special with you. Contact The Velora to discuss your group size, preferred date and workshop requirements.</p>
+          <div class="ws-cta-actions">
+            <a href="https://wa.me/919941555151" target="_blank" rel="noopener" class="btn btn-whatsapp" data-velora-wa="Hi Velora! I'd like to enquire about hosting a workshop. Group size: __ , Preferred date: __ , Online/Offline: __">Enquire about a workshop</a>
+            <a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" class="btn btn-insta" data-velora-ig>DM on Instagram</a>
+          </div>
+          <p class="ws-closing">Let's create, connect and make beautiful memories together!</p>
+        </div>
       </div>
     </div>
-    
-  </div>
+  </section>
 
-  <div class="section-head">
-    <span class="eyebrow">Choose your path</span>
-    <h2>Workshops &amp; kits</h2>
-  </div>
-  <div class="kit-grid">
-    <div class="kit-card">
-      <div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg></div>
-      <h4>Guided Workshops</h4>
-      <p>Small-batch sessions, in-person or online, where we teach the craft step by step.</p>
-      <ul>
-        <li>Beginner-friendly, no experience needed</li>
-        <li>All materials provided during the session</li>
-        <li>Take home what you make</li>
-      </ul>
-    </div>
-    <div class="kit-card">
-      <div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
-      <h4>DIY Kits</h4>
-      <p>Everything packed and ready to create your own piece at home, at your own pace.</p>
-      <ul>
-        <li>Pre-measured materials + tools</li>
-        <li>Simple illustrated instructions</li>
-        <li>Great for gifting too</li>
-      </ul>
-    </div>
-    <div class="kit-card">
-      <div class="kit-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
-      <h4>Raw Materials</h4>
-      <p>Already know your craft? Buy just the raw materials and beads, resin, findings, and more.</p>
-      <ul>
-        <li>Sold individually or in bundles</li>
-        <li>Great for hobbyists &amp; small sellers</li>
-        <li>Ask us for what you need specifically</li>
-      </ul>
-    </div>
-  </div>
-</div>
+  <!-- Section 2: DIY Kits -->
+  <section class="ws-section is-alt" id="diy-kits">
+    <div class="wrap ws-split is-reversed">
+      <div class="ws-media-col">
+        <div class="ws-media">
+          <picture>
+            <source srcset="images/workshop/diy-kits.webp" type="image/webp">
+            <img src="images/workshop/diy-kits.jpg" alt="The Velora DIY pipe cleaner flower-making kit" width="900" height="675" loading="lazy">
+          </picture>
+        </div>
+      </div>
 
+      <div class="ws-copy">
+        <h2>DIY Kits</h2>
+        <p class="ws-subheading">Create something beautiful with your own hands!</p>
+        <p class="ws-intro">Love handmade flowers? Now you can try creating them yourself! The Velora brings you DIY (Do It Yourself) kits for everyone who enjoys creativity, crafting and making something special. Our DIY kits are designed to make flower-making a fun and enjoyable experience, whether you're exploring a new hobby, spending creative time with friends or looking for a thoughtful activity.</p>
+
+        <div class="ws-cards-2">
+          <div class="ws-card">
+            <h3>What can you expect?</h3>
+            <ul>
+              <li>DIY kits for handmade pipe cleaner flowers.</li>
+              <li>Creative activities for beginners and craft enthusiasts.</li>
+              <li>An opportunity to explore your creativity at your own pace.</li>
+              <li>A fun gifting option for people who love handmade crafts.</li>
+            </ul>
+          </div>
+          <div class="ws-card">
+            <h3>Who are these kits for?</h3>
+            <ul>
+              <li>Beginners who want to explore flower-making.</li>
+              <li>Students and craft enthusiasts.</li>
+              <li>Friends and families looking for creative activities.</li>
+              <li>Anyone who loves handmade creations.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ws-cta-box">
+          <h3>Interested in a DIY kit?</h3>
+          <p>Want to try making your own everlasting flowers? Get in touch with The Velora to enquire about available kits, custom requirements and ordering details.</p>
+          <div class="ws-cta-actions">
+            <a href="https://wa.me/919941555151" target="_blank" rel="noopener" class="btn btn-whatsapp" data-velora-wa="Hi Velora! I'd like to enquire about your DIY kits.">Enquire about a DIY kit</a>
+            <a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" class="btn btn-insta" data-velora-ig>DM on Instagram</a>
+          </div>
+          <p class="ws-closing">Bring your creativity to life, one flower at a time!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Raw Materials -->
+  <section class="ws-section" id="raw-materials">
+    <div class="wrap ws-split">
+      <div class="ws-media-col">
+        <div class="ws-media">
+          <picture>
+            <source srcset="images/workshop/raw-materials.webp" type="image/webp">
+            <img src="images/workshop/raw-materials.jpg" alt="Pipe cleaners, floral wires, tapes, wrapping sheets, and flower-making supplies" width="900" height="675" loading="lazy">
+          </picture>
+        </div>
+      </div>
+
+      <div class="ws-copy">
+        <h2>Raw Materials</h2>
+        <p class="ws-subheading">Everything you need to create!</p>
+        <p class="ws-intro">Have a creative idea in mind? Looking for materials to make your own handmade flowers, bouquets or other craft creations? The Velora provides a range of raw materials and craft supplies for DIY enthusiasts, handmade flower creators, hobbyists and small businesses. From the basic materials used to create flowers to the finishing touches required for beautiful bouquets, we're here to help you bring your creative ideas to life!</p>
+
+        <h3 class="ws-subblock-title">What do we offer?</h3>
+        <div class="ws-cards-3">
+          <div class="ws-card">
+            <h3>Flower-making materials</h3>
+            <ul>
+              <li>Pipe cleaners (chenille stems) in different colours.</li>
+              <li>Artificial flower stamens and flower centres.</li>
+              <li>Floral wires.</li>
+              <li>Wooden sticks and flower stems.</li>
+              <li>Artificial leaves and other decorative elements.</li>
+            </ul>
+          </div>
+          <div class="ws-card">
+            <h3>Crafting essentials</h3>
+            <ul>
+              <li>Green floral tape.</li>
+              <li>Glue sticks.</li>
+              <li>Crafting accessories.</li>
+              <li>Beads and decorative embellishments.</li>
+              <li>Other essential flower-making supplies.</li>
+            </ul>
+          </div>
+          <div class="ws-card">
+            <h3>Bouquet wrapping &amp; packaging</h3>
+            <ul>
+              <li>Bouquet wrapping sheets.</li>
+              <li>Transparent wrapping covers.</li>
+              <li>Decorative wrapping papers and sheets.</li>
+              <li>Ribbons and bows.</li>
+              <li>Bouquet sleeves and packaging accessories.</li>
+              <li>Flower boxes and frames.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="ws-subblock-title">Who can purchase from us?</h3>
+        <div class="ws-chips">
+          <span class="ws-chip">DIY and craft enthusiasts</span>
+          <span class="ws-chip">Handmade flower creators</span>
+          <span class="ws-chip">Students and hobbyists</span>
+          <span class="ws-chip">Small handmade businesses</span>
+          <span class="ws-chip">Anyone interested in exploring creative projects</span>
+        </div>
+
+        <div class="ws-cta-box">
+          <h3>Individual &amp; bulk enquiries</h3>
+          <p>Whether you need a few supplies for your personal DIY project or materials in larger quantities for your handmade business, you can reach out to us. Contact The Velora for material availability, colour options, pricing and bulk enquiries.</p>
+          <div class="ws-cta-actions">
+            <a href="https://wa.me/919941555151" target="_blank" rel="noopener" class="btn btn-whatsapp" data-velora-wa="Hi Velora! I'd like to enquire about raw materials. Quantity (personal/bulk): __">Enquire about materials</a>
+            <a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" class="btn btn-insta" data-velora-ig>DM on Instagram</a>
+          </div>
+          <p class="ws-closing">Your creativity. Your ideas. Your creations. We've got the materials to help you get started!</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
+
 <footer>
   <div class="wrap">
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
           <div class="brand-badge">
-            <img src="./assets/logo.jpg" alt="Velora Logo">
+            <img src="images/logo.png" alt="The Velora logo" width="44" height="44">
           </div>
-          <div class="brand-name" style="color:var(--white);">வே<span>lora</span></div>
+          <div class="brand-name">வே<span>lora</span></div>
         </div>
-        <p class="desc">Affordable, fully-customisable handmade pieces — designed with you, made for you. Est. 8 December 2025.</p>
+        <p class="desc">Handmade pipe cleaner flowers, customised bouquets, creative gifts, DIY kits and workshops. Est. 8 December 2025.</p>
       </div>
       <div>
         <h5>Explore</h5>
         <ul>
           <li><a href="gallery.html">Gallery</a></li>
           <li><a href="custom.html">Custom Order</a></li>
-          <li><a href="workshop.html">Workshops &amp; Kits</a></li>
+          <li><a href="workshop.html#workshops">Workshops &amp; DIY</a></li>
+          <li><a href="workshop.html#diy-kits">DIY Kits</a></li>
           <li><a href="faq.html">FAQs</a></li>
         </ul>
       </div>
       <div>
         <h5>Say hello</h5>
         <ul>
-         <li><a href="mailto:hello@thevelora.com">hello@thevelora.com</a></li>
-          <li><a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener">@thevelora</a></li>
-          <li><a href="tel:+910000000000">+91 9941555151</a></li>
+          <li><a href="mailto:theveloragirl@gmail.com" data-velora-email>theveloragirl@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/thevelora11.11/" target="_blank" rel="noopener" data-velora-ig data-velora-text="handle">@thevelora</a></li>
+          <li><a href="tel:+919941555151" data-velora-phone>+91 9941555151</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">© 2026 The Velora. All pieces made with care.</div>
   </div>
 </footer>
-<script src="script.js"></script>
 
+<script src="script.js"></script>
+<script>
+(() => {
+  const header = document.querySelector('header.site-header');
+  const subnav = document.getElementById('wsSubnav');
+  const pills = Array.from(document.querySelectorAll('#wsSubnav .ws-pill'));
+  const sections = ['workshops', 'diy-kits', 'raw-materials']
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+  function syncTopOffset() {
+    const h = header ? header.getBoundingClientRect().height : 72;
+    const subH = subnav ? subnav.getBoundingClientRect().height : 62;
+    if (subnav) subnav.style.top = `${h}px`;
+    document.querySelectorAll('.ws-media-col').forEach((el) => {
+      el.style.top = `${h + subH + 20}px`;
+    });
+    sections.forEach((sec) => {
+      sec.style.scrollMarginTop = `${h + subH + 10}px`;
+    });
+  }
+
+  function setActive(id) {
+    pills.forEach((p) => p.classList.toggle('active', p.dataset.target === id));
+  }
+
+  if ('IntersectionObserver' in window && sections.length) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          setActive(entry.target.id);
+        }
+      });
+    }, {
+      rootMargin: '-32% 0px -55% 0px',
+      threshold: 0
+    });
+    sections.forEach((sec) => observer.observe(sec));
+  }
+
+  pills.forEach((pill) => {
+    pill.addEventListener('click', (e) => {
+      const target = document.getElementById(pill.dataset.target);
+      if (!target) return;
+      e.preventDefault();
+      setActive(pill.dataset.target);
+      const h = header ? header.getBoundingClientRect().height : 72;
+      const subH = subnav ? subnav.getBoundingClientRect().height : 62;
+      const y = window.scrollY + target.getBoundingClientRect().top - (h + subH + 8);
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+      history.replaceState(null, '', `#${pill.dataset.target}`);
+    });
+  });
+
+  window.addEventListener('resize', syncTopOffset);
+  syncTopOffset();
+  if (window.location.hash) {
+    const hashId = window.location.hash.slice(1);
+    if (sections.some((s) => s.id === hashId)) setActive(hashId);
+  }
+})();
+</script>
 </body>
 </html>

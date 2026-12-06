@@ -1,0 +1,65 @@
+{
+  "customized-bouquet-01": {
+    "title": "Customised Pipe Cleaner Bouquet",
+    "description": "Hand-twisted everlasting pipe cleaner flowers arranged in your chosen colour palette and custom wrapping.",
+    "status": "current",
+    "featured": true
+  },
+  "chocolate-bouquet-01": {
+    "title": "Chocolate Bouquet",
+    "description": "Handmade pipe cleaner blooms paired with your favourite chocolates, wrapped cleanly for birthdays and celebrations.",
+    "status": "current",
+    "featured": true
+  },
+  "gift-hampers-01": {
+    "title": "Custom Gift Hamper",
+    "description": "Curated handmade hamper combining everlasting pipe cleaner flowers, cute keepsakes, and personalised wrapping.",
+    "status": "current",
+    "featured": true
+  },
+  "mini-bouquet-01": {
+    "title": "Mini Bouquet",
+    "description": "A sweet pocket-sized pipe cleaner flower bouquet — ideal for simple gestures, appreciation gifts, and desk decor.",
+    "status": "current"
+  },
+  "photo-bouquet-01": {
+    "title": "Photo Bouquet",
+    "description": "Custom pipe cleaner flower bouquet tucked with printed Polaroid-style memories for birthdays and anniversaries.",
+    "status": "current"
+  },
+  "bag-charms-01": {
+    "title": "Handmade Bag Charm",
+    "description": "Playful pipe cleaner flower and ribbon charm made to brighten everyday tote bags and backpacks.",
+    "status": "current"
+  },
+  "keychains-01": {
+    "title": "Pipe Cleaner Flower Keychain",
+    "description": "Soft everlasting bloom keychain finished with sturdy clasp hardware in your favourite pastel shades.",
+    "status": "current"
+  },
+  "fridge-magnets-01": {
+    "title": "Floral Fridge Magnet",
+    "description": "Tiny handcrafted pipe cleaner flower magnet that adds a warm pop of colour to fridges and study boards.",
+    "status": "current"
+  },
+  "charger-cable-protectors-01": {
+    "title": "Flower Charger Cable Protector",
+    "description": "Cute handmade pipe cleaner flower wrap designed to dress up and protect everyday charging cables.",
+    "status": "current"
+  },
+  "curtain-ties-01": {
+    "title": "Pipe Cleaner Curtain Tie",
+    "description": "Custom-coloured floral curtain tie-back crafted to hold drapes softly with an everlasting bloom accent.",
+    "status": "current"
+  },
+  "frames-01": {
+    "title": "Handmade Flower Frame",
+    "description": "Keepsake display frame accented with custom pipe cleaner blossoms and personalised notes or photos.",
+    "status": "current"
+  },
+  "pots-01": {
+    "title": "Mini Flower Pot",
+    "description": "Everlasting pipe cleaner flower arrangement set in a compact decorative pot for desks and bedside tables.",
+    "status": "current"
+  }
+}
